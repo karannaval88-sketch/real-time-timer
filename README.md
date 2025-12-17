@@ -1,44 +1,24 @@
-# Real-Time Timer Application
+# Real-Time Countdown Timer
 
 ## Overview
-The Real-Time Timer is a precise and responsive timer application designed to track time accurately across application lifecycle events. The project emphasizes real-time updates, correct time calculations, and reliable state management.
+A desktop-based countdown timer application designed with accurate time tracking and smooth UI animations. The project emphasizes event-driven programming and custom UI components.
 
-## Features
-- Start, pause, resume, and reset timer
-- Real-time UI updates
-- Accurate time tracking without drift
-- Lifecycle-aware state management
-- Smooth performance and minimal resource usage
+## Key Features
+- Start, pause, resume, and reset timer controls
+- Accurate second-based countdown
+- Smooth animated progress bar
+- Dynamic color transitions based on remaining time
+- Completion alert with notification
 
 ## Tech Stack
-- Flutter
-- Dart
-- State Management (setState / ValueNotifier / Streams)
+- Java
+- Swing
+- Event-driven programming
 
-## How It Works
-- Timer logic is based on timestamp calculations rather than UI ticks
-- Start time is recorded using system time
-- Elapsed time is calculated dynamically using current time minus start time
-- Timer state is preserved during app pause/resume events
-- UI updates reflect accurate elapsed time in real time
-
-## Technical Highlights
-- Event-driven timer logic
-- Lifecycle-safe time calculation
-- Separation of UI rendering and timing logic
-- Optimized update intervals to balance performance and accuracy
-
-## Key Learnings
-- Handling time-based logic in mobile applications
-- Preventing timer drift and inconsistencies
-- Managing app lifecycle events
-- Designing reliable real-time features
-
-## Use Cases
-- Productivity timers
-- Study or workout tracking
-- Time-based utilities
-- Session tracking features in larger applications
+## Learning Outcome
+- Built custom UI components
+- Implemented smooth animations and progress tracking
+- Strengthened understanding of event-driven application design
 
 ## Status
 Completed learning project
